@@ -56,3 +56,16 @@ Tehdyt tehtävät:
 - Tehtävä 3: 10 p
 
 **Yhteensä 10 p**
+
+
+### JS-moduuli 5: AJAX
+
+https://github.com/usmanahm7/harjoittelu-projekti/tree/main/Ohjelmisto%202/ohjelmointi%202%20teht%C3%A4v%C3%A4t/mod05
+
+Tehdyt tehtävät:
+- Tehtävä 1: 2 p
+- Tehtävä 2: 3 p
+- Tehtävä 4: 2 p
+- Tehtävä 5: 4 p
+
+**Yhteensä 11 p**
